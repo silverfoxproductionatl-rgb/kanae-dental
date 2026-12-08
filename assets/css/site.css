@@ -294,7 +294,20 @@ body.locked{overflow:hidden}
 .cta-band .tel-big{font-family:var(--en);font-size:clamp(24px,3vw,30px);font-weight:800;letter-spacing:.04em;color:var(--brand-ink);text-decoration:none;display:block}
 @media (max-width:760px){.cta-band{grid-template-columns:1fr}}
 
-/* news */
+/* news (compact list) */
+.news-sec{padding-block:clamp(16px,2.4vw,28px)}
+.news-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 20px;flex-wrap:wrap;margin-bottom:14px}
+.news-head h2{font-size:20px;letter-spacing:.08em}
+.news-head p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+.deck.news{grid-auto-rows:auto;gap:12px}
+.deck.news .card{flex-direction:row;align-items:center;border-radius:var(--radius-sm);box-shadow:0 10px 24px -16px rgba(120,36,82,.45),0 1px 2px rgba(120,36,82,.08)}
+.deck.news .card:hover{transform:translateY(-2px)}
+.deck.news .card .tx{padding:14px 52px 14px 20px;position:relative}
+.deck.news .card .tag{font-size:11.5px;letter-spacing:.12em;margin-bottom:2px}
+.deck.news .card h3{font-size:16px;margin:0 0 2px;min-height:0}
+.deck.news .card .sum{font-size:13.5px;--clamp:1}
+.deck.news .card .more{position:absolute;right:16px;top:50%;margin:-11px 0 0;padding:0;font-size:0}
+@media (max-width:640px){.deck.news{--cols:1}.deck.news .card .tag{display:block;font-size:10.5px}.deck.news .card h3{font-size:15px}.deck.news .card .sum{display:-webkit-box;font-size:12.5px}.deck.news .card .more{display:flex}}
 .news-date{font-family:var(--en);font-size:13px;color:var(--brand);font-weight:700;letter-spacing:.08em}
 
 /* director feature */

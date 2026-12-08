@@ -50,7 +50,7 @@ def build(g):
         card("news-11th", "開業11周年を迎えました", "地域の皆さまのお陰をもちまして、クリニック開業11周年を迎えることができました。",
              '''<p class="news-date">2023.09.26</p>
 <p>大阪市住吉区長居の歯科 かなえデンタルクリニックでは、地域の皆さまのお陰をもちまして、クリニック開業11周年を迎えることができました。誠にありがとうございます。</p>''',
-             extra_ph=news_ph("2023.09.26", "#fbe1ee,#f1ecfb"), tag="NEWS", more="お知らせを読む"),
+             tag="2023.09.26　NEWS", more="お知らせを読む"),
         card("news-halloween", "ハロウィンキャンペーン", "ダーマペン StemC'rum SR（GF＋幹細胞）、メソガンを特別価格でご提供（2023年10月末までにご来院の方限定）。",
              f'''<p class="news-date">2023.09.26</p>
 <p>ハロウィンキャンペーンをします！</p>
@@ -63,7 +63,7 @@ def build(g):
 <h4>メッセージ内容</h4>
 <ul><li>お名前（フリガナ）</li><li>電話番号</li><li>ご希望のお日にち（候補日3つ）</li></ul>
 <div class="actions"><a class="btn btn-line" href="{LINE}" target="_blank" rel="noopener">{ICON["line"]}LINE@</a><a class="btn btn-soft" href="{LINE_ART}" target="_blank" rel="noopener">{ICON["line"]}アートメイク専用LINE@</a></div>''',
-             extra_ph=news_ph("HALLOWEEN", "#fff1d6,#fbe1ee"), tag="CAMPAIGN", more="お知らせを読む"),
+             tag="2023.09.26　CAMPAIGN", more="お知らせを読む"),
     ]
 
     index = head("index.html", "大阪市住吉区長居の歯科・アートメイクのかなえデンタルクリニック",
@@ -121,9 +121,9 @@ def build(g):
   </div>
 </div></section>
 
-<section class="section tight-top" id="news"><div class="wrap">
-  <div class="sec-head"><div><span class="kicker">NEWS</span><h2>お知らせ</h2></div><p>最新情報はブログ・Instagramでもお知らせしています。</p></div>
-  {deck("お知らせ", news_cards, cols=2, size="large", vw=640, vh=720)}
+<section class="section tight-top news-sec" id="news"><div class="wrap">
+  <div class="news-head"><h2><span class="kicker" style="display:inline;margin-right:12px">NEWS</span>お知らせ</h2><p>最新情報はブログ・Instagramでもお知らせしています。</p></div>
+  {deck("お知らせ", news_cards, cols=2, size="news", vw=600, vh=640)}
 </div></section>
 
 <section class="section tight-top" id="access"><div class="wrap">
